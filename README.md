@@ -7,6 +7,8 @@
  /><br />
 02x08 Breakout board from 2 to 2.54 mm pitch
 
+Designed with Kicad 9
+
 # PCB
 ## Dimensions
 <img
@@ -31,4 +33,4 @@
     loading="lazy" 
     style="max-width: 62%; height: auto;"
  /><br />
- Based on 2 layer JLCPCB stackup
+ Based on 2 layer [JLCPCB](https://jlcpcb.com/pcb-fabrication/fr4-pcb) [stackup](https://jlcpcb.com/capabilities/pcb-capabilities)
